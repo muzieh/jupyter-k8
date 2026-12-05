@@ -1,5 +1,7 @@
 # Reachable from the tailnet only, as https://jupyter.angora-wahoo.ts.net
-# tls.hosts takes a BARE label - the operator appends the tailnet domain.
+# tls.hosts is the full name. The Tailscale operator takes the part before the
+# first dot as the device name ("jupyter"). With the full name, Argo CD shows
+# an https link to the app instead of an http one.
 # Traffic goes to oauth2-proxy (DSM login), never straight to Jupyter.
 apiVersion: networking.k8s.io/v1
 kind: Ingress
@@ -9,7 +11,7 @@ spec:
   ingressClassName: tailscale
   tls:
     - hosts:
-        - jupyter
+        - jupyter.angora-wahoo.ts.net
   rules:
     - http:
         paths:
