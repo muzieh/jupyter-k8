@@ -22,4 +22,4 @@ resources:
 images:
 - name: app-image
   newName: localhost:30500/jupyter
-  newTag: 364e88a
+  newTag: c2f6b56
