@@ -2,3 +2,7 @@
 # the new image is deployed a few minutes later.
 openai>=1.40
 python-dotenv
+# Quantum computing
+qiskit[visualization]
+qiskit-aer
+qiskit-ibm-runtime

@@ -15,4 +15,4 @@ RUN pip install --no-cache-dir -r /tmp/requirements.txt \
 
 # Smoke test: a package that does not import fails the build, so a broken
 # image never reaches the registry.
-RUN python -c "import openai, dotenv; print('openai', openai.__version__)"
+RUN python -c "import openai, dotenv, qiskit, qiskit_aer, qiskit_ibm_runtime; print('openai', openai.__version__, 'qiskit', qiskit.__version__)"
